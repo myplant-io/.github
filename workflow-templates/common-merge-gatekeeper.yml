@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Run merge-gatekeeper
         if: ${{ !(github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main') }}
-        uses: upsidr/merge-gatekeeper@v1
+        uses: upsidr/merge-gatekeeper@v2
         with:
           token: ${{ secrets.CI_PAT }}
           timeout: 1200
